@@ -1,0 +1,22 @@
+export const SKILLS = [
+  { id: 1, skill: "python", category: "Software Development" },
+  { id: 2, skill: "javascript", category: "Software Development" },
+  { id: 3, skill: "typescript", category: "Software Development" },
+  { id: 4, skill: "react", category: "Software Development" },
+  { id: 5, skill: "java", category: "Software Development" },
+  { id: 6, skill: "sql", category: "Software Development" },
+  { id: 7, skill: "aws", category: "Software Development" },
+  { id: 8, skill: "node.js", category: "Software Development" },
+  { id: 9, skill: "c#", category: "Software Development" },
+  { id: 10, skill: "microservices", category: "Software Development" },
+
+  { id: 11, skill: "communication", category: "Customer Service" },
+  { id: 12, skill: "problem solving", category: "Customer Service" },
+  { id: 13, skill: "attention to detail", category: "Customer Service" },
+  { id: 14, skill: "organizational", category: "Customer Service" },
+  { id: 15, skill: "customer success", category: "Customer Service" },
+  { id: 16, skill: "technical support", category: "Customer Service" },
+  { id: 17, skill: "customer support", category: "Customer Service" },
+  { id: 18, skill: "time management", category: "Customer Service" },
+  { id: 19, skill: "organization", category: "Customer Service" },
+];
